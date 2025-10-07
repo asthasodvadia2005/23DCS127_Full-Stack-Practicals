@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Total Income</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+      text-align: center;
+      width: 350px;
+    }
+    h2 {
+      margin-bottom: 15px;
+      color: #333;
+    }
+    p, h3 {
+      font-size: 18px;
+      margin: 10px 0;
+      color: #444;
+    }
+    a {
+      display: inline-block;
+      margin-top: 15px;
+      text-decoration: none;
+      background: #007BFF;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 8px;
+    }
+    a:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Income Summary</h2>
+    <p>Income Source 1: <%= income1 %></p>
+    <p>Income Source 2: <%= income2 %></p>
+    <h3>Total Income: <%= total %></h3>
+
+    <a href="/">Go Back</a>
+  </div>
+</body>
+</html>

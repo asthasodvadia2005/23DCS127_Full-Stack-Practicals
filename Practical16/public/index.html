@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Me | Freelance Portfolio</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f0f8ff;
+      text-align: center;
+      margin-top: 80px;
+    }
+    form {
+      background: #ffffff;
+      padding: 30px;
+      width: 400px;
+      margin: 0 auto;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    input, textarea {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 2px solid #00aaff;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+    button {
+      background: #00aaff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 18px;
+    }
+    button:hover {
+      background: #0090dd;
+    }
+  </style>
+</head>
+<body>
+  <h1>📬 Contact Me</h1>
+  <form action="/send" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required />
+    <input type="email" name="email" placeholder="Your Email" required />
+    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+    <br />
+    <button type="submit">Send Message</button>
+  </form>
+</body>
+</html>

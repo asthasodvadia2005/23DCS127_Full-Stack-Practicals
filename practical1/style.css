@@ -1,0 +1,72 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Centering layout */
+body {
+  font-family: 'Helvetica Neue', sans-serif;
+  background: linear-gradient(to right, #8cabc3, #8cabc3);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Poll container */
+.container {
+  background-color: #082ea8;
+  padding: 35px 40px;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 550px;
+  width: 100%;
+  margin: auto;
+}
+
+/* Header */
+.container h1 {
+  font-size: 24px;
+  color: #071601;
+  margin-bottom: 30px;
+}
+
+/* Voting buttons */
+.poll {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.poll button {
+  background-color: #b46c00;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.poll button:hover {
+  background-color: #f57c00;
+}
+
+/* Results section */
+.results h2 {
+  font-size: 20px;
+  color: #558b2f;
+  margin-bottom: 15px;
+}
+
+.results p {
+  font-size: 17px;
+  color: #4e342e;
+  margin: 6px 0;
+}

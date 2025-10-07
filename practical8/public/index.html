@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rep Counter</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background: linear-gradient(to right, #6a11cb, #2575fc);
+      color: white;
+    }
+    .counter-container {
+      text-align: center;
+      background: rgba(0,0,0,0.5);
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+    button {
+      font-size: 1.5rem;
+      padding: 15px 25px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      opacity: 0.8;
+    }
+    .increase { background: #28a745; color: white; }
+    .decrease { background: #dc3545; color: white; }
+    .reset { background: #ffc107; color: black; }
+  </style>
+</head>
+<body>
+  <div class="counter-container">
+    <h1 id="count">0</h1>
+    <div class="buttons">
+      <button class="decrease">-</button>
+      <button class="increase">+</button>
+      <button class="reset">Reset</button>
+    </div>
+  </div>
+
+  <script>
+    // Get elements
+    const countEl = document.getElementById('count');
+    const increaseBtn = document.querySelector('.increase');
+    const decreaseBtn = document.querySelector('.decrease');
+    const resetBtn = document.querySelector('.reset');
+
+    // Load saved count from localStorage
+    let count = localStorage.getItem('repCount') ? parseInt(localStorage.getItem('repCount')) : 0;
+    countEl.textContent = count;
+
+    // Update UI + save to localStorage
+    function updateCount(newCount) {
+      count = newCount;
+      countEl.textContent = count;
+      localStorage.setItem('repCount', count);
+    }
+
+    // Button listeners
+    increaseBtn.addEventListener('click', () => updateCount(count + 1));
+    decreaseBtn.addEventListener('click', () => updateCount(count > 0 ? count - 1 : 0));
+    resetBtn.addEventListener('click', () => updateCount(0));
+  </script>
+</body>
+</html>
+
